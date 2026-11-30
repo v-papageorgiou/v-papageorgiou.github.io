@@ -1,7 +1,7 @@
 # Website theme
 
-The website defaults to a paper and ink theme: a warm off-white background,
-subtle monochrome grain, dark text, muted green links, and soft neutral borders.
+The website defaults to a paper and ink theme with an off-white background,
+dark text, muted green links, and soft neutral borders.
 A toggle in the header switches to warm charcoal with softer light text.
 The reader's choice is saved locally and restored before the page paints.
 System color preferences do not override the default paper theme.
@@ -16,10 +16,6 @@ elements, and JetBrains Mono for code and blog metadata. Fonts are loaded by
 - `src/app/globals.css` defines both palettes as CSS variables and exposes them
   to Tailwind. The `data-theme` attribute on the root selects the dark palette.
   Change `--background` in the corresponding palette to adjust the paper color.
-- `public/paper-grain.svg` and `public/paper-grain-dark.svg` are deterministic
-  tiles of dark and white specks, with opacity tuned for each background.
-  The `.paper-texture` class repeats them at their native 256px size behind
-  content, without animation or a layer that can intercept clicks.
 - `src/components/ThemeToggle.tsx` provides the accessible header toggle and
   synchronizes changes across browser tabs. `src/lib/appearance.ts` contains
   the storage key and the initialization script used in the root layout.

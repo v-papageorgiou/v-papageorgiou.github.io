@@ -5,9 +5,9 @@ export const colors = {
   textLink: 'text-link',
 
   // Paper surfaces
-  bgMain: 'bg-background paper-texture',
+  bgMain: 'bg-background',
   bgCard: 'bg-paper-surface/60',
-  bgNav: 'bg-background paper-texture',
+  bgNav: 'bg-background',
   bgFooter: 'bg-background/65',
   bgProfileImage: 'bg-paper-inset',
   bgAbstract: 'bg-accent-surface/70',

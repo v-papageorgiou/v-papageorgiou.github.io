@@ -17,7 +17,6 @@
   --paper-hover: #e6efe8;
   --paper-line: #dbe4dd;
   --paper-line-strong: #9db6a4;
-  --paper-grain: url('/paper-grain.svg');
   --selection: #d9eadf;
   --shadow-card: 0 1px 3px rgb(48 46 42 / 0.025);
   --shadow-profile: 0 3px 12px rgb(48 46 42 / 0.1);
@@ -40,7 +39,6 @@
   --paper-hover: #34453a;
   --paper-line: #3d4941;
   --paper-line-strong: #607c68;
-  --paper-grain: url('/paper-grain-dark.svg');
   --selection: #3c5b48;
   --shadow-card: 0 1px 3px rgb(0 0 0 / 0.08);
   --shadow-profile: 0 3px 12px rgb(0 0 0 / 0.2);
@@ -63,12 +61,6 @@
   --color-paper-line-strong: var(--paper-line-strong);
   --font-sans: var(--font-primary);
   --font-mono: var(--font-code);
-}
-
-.paper-texture {
-  background-image: var(--paper-grain);
-  background-repeat: repeat;
-  background-size: 256px 256px;
 }
 
 body {
